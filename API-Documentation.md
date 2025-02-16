@@ -142,7 +142,9 @@ Parameters: name(product) or email
 Middleware: auth:admin
 
 Response: Display the orders placed based on the information entered in the search bar
+
 ## Create Rate
+
 URL: POST /rates/{product_id}/{email}/{order_id}
 
 Parameters: product_id,email,order_id
@@ -157,7 +159,8 @@ Parameters: product_id
 
 Response: Display reviews for the specified product.
 
-## Show Rate By email
+## Show Rate By Email
+
 URL: GET /rates/email/{email}/{product_id}
 
 Parameters: product_id,email
